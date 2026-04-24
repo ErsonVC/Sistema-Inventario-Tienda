@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: Tienda-Inventario
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/inventario_db
+    username: postgres
+    password: hsmcxz
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: diraizely@gmail.com
+    password: "uvmc kxim fjvi msja" # Tip: Usa comillas para evitar problemas con espacios
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+# AQUÍ ESTABA EL ERROR: 'alerta' debe estar al ras de la izquierda
+alerta:
+  email:
+    destinatario: diraizely@gmail.com
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
